@@ -2,53 +2,29 @@
 
 **Equip your agents to use open source right.**
 
-GitHits connects software factories and coding agents to a version-aware
-index of open-source code, documentation, and package data. Discover,
-use, debug, and maintain dependencies through one interface.
+GitHits provides the infrastructure connecting software factories and coding agents to the open-source ecosystem. Our version-aware index brings code, documentation and package data together so agents can discover, use, debug and maintain dependencies through one interface.
 
-[Connect your agent](https://githits.com/init/) ·
-[Documentation](https://docs.githits.com/) ·
-[Explore the index](https://index.githits.dev/)
+[Connect your agent](https://githits.com/init/) · [Documentation](https://docs.githits.com/) · [Explore the index](https://index.githits.dev/)
 
-**Maintain an open-source project?**
-[Find your repository and get its README badge](https://index.githits.dev/?host=github.com#target-form).
+## From choosing a dependency to maintaining it
 
-## Beyond your local codebase
+Give your agents access to the upstream information they need throughout development.
 
-Your agent can grep, glob, and read your local codebase. Working across
-your dependencies also means finding the right upstream source,
-documentation, and release.
+- **Discover** existing solutions and inspect integration constraints before choosing a dependency.
+- **Use** APIs by reading source and documentation, checking types and call sites at the version your project uses.
+- **Debug** failures by tracing behavior into dependency implementations.
+- **Maintain** software by comparing versions and checking release notes, dependency changes and known vulnerabilities before upgrading.
 
-GitHits brings those sources together so agents can investigate
-unfamiliar integrations, undocumented APIs, version-specific behavior,
-and dependency internals.
+Agents can search, grep, browse and read directly, or delegate research and example generation to GitHits-managed subagents. Research returns explanations with cited sources. Generated examples draw on other open-source projects and include source links and license information.
 
-- **Code:** Search, grep, browse files, and read exact line ranges or
-  symbols at a package version or repository revision, without cloning.
-- **Documentation:** Search and read hosted docs and documentation
-  in repositories.
-- **Examples:** Generate implementation examples informed by other
-  open-source projects, with source links and license information.
-- **Package intelligence:** Inspect dependencies, known vulnerabilities,
-  changelogs, and changes between versions.
+## Connect GitHits to your workflow
 
-Connect through the CLI or MCP, or explore the
-[REST API](https://docs.githits.com/api/overview) for custom integrations.
+Start with the CLI or MCP. For custom retrieval and orchestration, explore the [REST API](https://docs.githits.com/api/overview), available for evaluation while its v1 contract is being finalized.
 
-## Who it's for
-
-People building software factories, developers using coding agents,
-and teams building AI-assisted development workflows. GitHits supports
-new development, maintenance, and modernization.
+For repository and CI checks, [GitHits Scan (Alpha)](https://docs.githits.com/scan/overview) generates a software bill of materials, audits dependencies and checks license policies. Install it separately from the CLI and MCP.
 
 ## Maintain an open-source project?
 
-Help users and their agents work with your project's actual code and
-documentation, including releases absent from a model's training.
+Help agents work with your project's actual code and documentation, including new releases beyond their training.
 
-Find your repository in the GitHits Index and copy its badge Markdown
-into your README. The badge shows index status and links to your
-project's page. Agents connected to GitHits can query its available
-code and documentation.
-
-[Find your repository and get the badge](https://index.githits.dev/?host=github.com#target-form)
+[Find your repository and get its README badge](https://index.githits.dev/?host=github.com#target-form). The badge shows index status and links to your project's page, where users can discover the sources available to agents connected to GitHits.
